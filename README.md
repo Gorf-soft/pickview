@@ -5,6 +5,7 @@
 ![Badge](https://img.shields.io/badge/Platform-Windows_10%2F11-blue?logo=windows)
 ![Badge](https://img.shields.io/badge/.NET-8.0-purple?logo=dotnet)
 ![Badge](https://img.shields.io/badge/License-Proprietary-red)
+![Downloads](https://img.shields.io/github/downloads/[사장님아이디]/[레포이름]/total?style=flat-square&logo=github&color=blue)
 
 ---
 
