@@ -5,7 +5,7 @@
 ![Badge](https://img.shields.io/badge/Platform-Windows_10%2F11-blue?logo=windows)
 ![Badge](https://img.shields.io/badge/.NET-8.0-purple?logo=dotnet)
 ![Badge](https://img.shields.io/badge/License-Proprietary-red)
-![Downloads](https://img.shields.io/github/downloads/[사장님아이디]/[레포이름]/total?style=flat-square&logo=github&color=blue)
+![Downloads](https://img.shields.io/github/downloads/Gorf-soft/pickview/total?style=flat-square&logo=github&color=blue)
 
 ---
 
@@ -41,7 +41,7 @@
 
 최신 버전은 아래 링크에서 다운로드할 수 있습니다.
 
-👉 **[최신 버전 다운로드 (Latest Release)](https://github.com/[아이디]/[레포이름]/releases/latest)**
+👉 **[최신 버전 다운로드 (Latest Release)](https://github.com/Gorf-soft/pickview/releases/latest/download/PickView_Setup.exe)**
 
 ---
 
